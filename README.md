@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NGORA Enterprise Management System
 
 A comprehensive web-based enterprise management platform built with Django REST Framework and React.js, designed to manage Human Resources, Attendance with GPS geo-fencing, Activity Planning, Finance, Vehicle Fleet, and multi-level approval workflows with strict Separation of Duties.
@@ -242,3 +243,6 @@ Proprietary - NGORA Organization
 ## Support
 
 For technical support or feature requests, contact the IT department.
+=======
+# ngora-system
+>>>>>>> 534a1e11404827839dbe0a2b3590f169d9bf8ae6
